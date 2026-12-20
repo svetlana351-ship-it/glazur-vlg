@@ -20,6 +20,19 @@
 </style>
 <link rel="stylesheet" href="style-prod.css">
 <style>.s-total{display:none}</style>
+<style>
+html { background: var(--c-canvas); }
+body.s-prod { background: transparent; }
+body.s-prod::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("assets/bg3.webp") center / cover no-repeat;
+  opacity: .55;
+}
+</style>
 </head>
 <body class="s-prod" id="top" data-wa="" data-tg="" data-max="">
 <header class="s-bar" data-s-bar>
